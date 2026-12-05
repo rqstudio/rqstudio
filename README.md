@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rahmad Darmadi 👋
 
-<!--
-**rqstudio/rqstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI enthusiast from Indonesia | Building useful AI tools in Bahasa Indonesia**
 
-Here are some ideas to get you started:
+I'm a vocational graduate (SMK Teknik IT & Elektro) exploring how AI can help everyday work — from prompting and automation to managing multiple AI accounts in one place.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm working on
+- **Multi-Agent Account Manager — Bahasa Indonesia version**
+  Indonesian translation (996 UI strings) of an open-source multi-agent account manager, so Indonesian users can use it in their own language.
+
+### 🌱 Learning & interests
+- AI prompting and practical AI workflows
+- Open-source tools and GitHub Actions builds
+- Freelance services powered by AI
+
+### 📫 Get in touch
+- Email: rqstudio11@gmail.com
+- GitHub: [@rqstudio](https://github.com/rqstudio)
+
+---
+*Open to collaboration and freelance projects.*
