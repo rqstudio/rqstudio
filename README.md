@@ -1,21 +1,26 @@
 # Hi, I'm Rahmad Darmadi 👋
 
-**AI enthusiast from Indonesia | Building useful AI tools in Bahasa Indonesia**
+**AI tools builder from Indonesia | Open-source AI workflows, automation, and digital products**
 
-I'm a vocational graduate (SMK Teknik IT & Elektro) exploring how AI can help everyday work — from prompting and automation to managing multiple AI accounts in one place.
+I build practical AI tools and workflows that help people work faster — from AI prompting and automation to curated open-source tools with bilingual guides.
 
-### 🔭 What I'm working on
-- **Multi-Agent Account Manager — Bahasa Indonesia version**
-  Indonesian translation (996 UI strings) of an open-source multi-agent account manager, so Indonesian users can use it in their own language.
+## What I do
 
-### 🌱 Learning & interests
-- AI prompting and practical AI workflows
-- Open-source tools and GitHub Actions builds
-- Freelance services powered by AI
+- **Open-source AI tools** — curating, documenting, and extending useful AI repositories with English–Indonesian guides
+- **AI workflows & automation** — practical prompting systems and agent workflows for everyday work
+- **Digital products** — ready-to-use AI skills and tools for creators and professionals
 
-### 📫 Get in touch
-- Email: rqstudio11@gmail.com
+## Featured work
+
+- [LocalSend](https://github.com/rqstudio/localsend) — send files between devices over local network
+- [Stirling-PDF](https://github.com/rqstudio/Stirling-PDF) — self-hosted PDF tools
+- [Firecrawl](https://github.com/rqstudio/firecrawl) — web data for AI agents
+- [Immich](https://github.com/rqstudio/immich) — self-hosted photo and video backup
+
+## Connect
+
+- Threads: [@rahmad_quraisy](https://www.threads.com/@rahmad_quraisy)
+- Store: [lynk.id/rahmad_quraisy](https://lynk.id/rahmad_quraisy)
 - GitHub: [@rqstudio](https://github.com/rqstudio)
 
----
-*Open to collaboration and freelance projects.*
+*Open to collaboration on AI tools and automation projects.*
