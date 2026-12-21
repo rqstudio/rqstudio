@@ -1,12 +1,12 @@
-# Hi, I'm Rahmad Darmadi 👋
+# Hi, I'm Rahmad Quraisy 👋
 
 **AI tools builder from Indonesia | Open-source AI workflows, automation, and digital products**
 
-I build practical AI tools and workflows that help people work faster — from AI prompting and automation to curated open-source tools with bilingual guides.
+I build practical AI tools and workflows that help people work faster — from AI prompting and automation to curated open-source tools with easy-to-understand guides.
 
 ## What I do
 
-- **Open-source AI tools** — curating, documenting, and extending useful AI repositories with English–Indonesian guides
+- **Open-source AI tools** — curating, documenting, and extending useful AI repositories with easy-to-understand guides
 - **AI workflows & automation** — practical prompting systems and agent workflows for everyday work
 - **Digital products** — ready-to-use AI skills and tools for creators and professionals
 
